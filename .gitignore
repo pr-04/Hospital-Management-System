@@ -1,0 +1,28 @@
+# Compilation outputs
+out/
+bin/
+*.class
+
+# Project specific
+lib/*.jar
+# Note: Usually we don't push JARs, but since this is a portable project, 
+# it's often easier for students to keep them. 
+# However, for a professional look, we should exclude them and provide a download script.
+# I will keep them for now as per user previous actions.
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.iml
+
+# Gemini specific
+.gemini/
+antigravity/
+brain/
+implementation_plan.md
+task.md
+walkthrough.md
